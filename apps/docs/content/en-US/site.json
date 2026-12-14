@@ -1,0 +1,22 @@
+{
+  "title": "Bella Beauty preview documentation",
+  "description": "T0 independent static preview with measured Odyss\u00e9e composition and mandatory UI/UX palette/typography.",
+  "sections": [
+    {
+      "title": "Architecture and shifts",
+      "text": "Build-time CMS JSON adapter behind CmsPort and ContentFactory. JSON ConfigManager validated with Zod; basePath and siteUrl control static Pages paths. infra.cms.provider=json and infra.cms.json.locale select content. infra.motion.provider=gsap-lenis selects MotionFactory adapter; SDK imports remain within infrastructure. No backend, forms, payment, login or storage."
+    },
+    {
+      "title": "Sources and media",
+      "text": "Primary reciprocal Facebook/Instagram and Treatwell confirm contact, services and existing third-party booking. Five selected current Treatwell service prices retain source and consultation date. August 2026 free laser trial is dated and subject to availability confirmation; July 2026 and February/December 2025 promotions are historical, not current. Eleven own source images and seven complete videos stay research-only; five pertinent official native videos are used, including three explicitly dated archive items. Licensed Pexels photographs/video are illustrative, not staff or results."
+    },
+    {
+      "title": "Motion and accessibility",
+      "text": "GSAP ScrollTrigger and Lenis source mechanisms are reproduced behind a domain motion port and abstract factory. Hero200svh, mid-screen sticky nav, asymmetric image scaling and scroll shifts, four-card5s active rail and pinned region, word entrances1s/expo.out/.04 stagger, footer scale1.5\u21921 are source-derived. Manual pause/reduced motion stop animation and stock video. Accessible native modal, menu focus, Escape and manual carousel navigation retain contact access."
+    },
+    {
+      "title": "Verification and publication",
+      "text": "Web/docs build/export, desktop/mobile direct visual/functional/media/motion/fidelity review and published mobile Lighthouse required. Preview remains noindex. Automated suites, lint, coverage and Storybook disabled. Public GitHub Pages under freela-mgmt; no Firebase release."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+import type{AnchorHTMLAttributes}from'react';export function TextLink(p:AnchorHTMLAttributes<HTMLAnchorElement>){return <a {...p} className={'inline-flex min-h-11 items-center border-b border-current text-xs uppercase tracking-wide focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 '+(p.className||'')}/>}

@@ -1,0 +1,1 @@
+export interface MotionController{destroy():void;select(index:number):void;freeze(value:boolean):void}export interface MotionPort{mount(root:HTMLElement,onSlide:(index:number)=>void):MotionController}

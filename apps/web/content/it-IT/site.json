@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "title": "Bella Beauty | Centro estetico a Busto Arsizio",
+    "description": "Viso, corpo, unghie, lash e brow. Scopri Bella Beauty in Via Giuseppe Mazzini 38, Busto Arsizio: contatto diretto e prenotazioni sul profilo Treatwell."
+  },
+  "brand": {
+    "name": "Bella Beauty",
+    "address": "Via Giuseppe Mazzini 38, 21052 Busto Arsizio (VA)",
+    "phone": "+393880526857",
+    "phoneLabel": "+39 388 052 6857",
+    "email": "bellabeauty.centroestetico@gmail.com",
+    "whatsapp": "https://wa.me/393880526857",
+    "instagram": "https://www.instagram.com/bellabeauty.centroestetico/",
+    "booking": "https://www.treatwell.it/salone/centro-estetico-bella-beauty/",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Bella+Beauty+Via+Giuseppe+Mazzini+38+Busto+Arsizio"
+  },
+  "nav": [
+    {
+      "label": "Trattamenti",
+      "href": "#trattamenti"
+    },
+    {
+      "label": "Lo studio",
+      "href": "#studio"
+    },
+    {
+      "label": "Lavori",
+      "href": "#lavori"
+    },
+    {
+      "label": "Listino",
+      "href": "#listino"
+    },
+    {
+      "label": "Prenota",
+      "href": "https://www.treatwell.it/salone/centro-estetico-bella-beauty/"
+    }
+  ],
+  "hero": {
+    "title": "Estetica e beauty care, a Busto Arsizio.",
+    "illustration": "Video e fotografie illustrative"
+  },
+  "intro": {
+    "title": "Un indirizzo per viso, corpo, unghie, ciglia e sopracciglia. Bella Beauty ti aspetta in Via Giuseppe Mazzini 38, a Busto Arsizio. Scopri i servizi del centro e scegli come prenotare il tuo prossimo appuntamento.",
+    "text": "Guarda i lavori e i trattamenti presentati dal centro. Per il prossimo appuntamento, scrivi su WhatsApp o prenota su Treatwell.",
+    "action": "PRENOTA SU TREATWELL",
+    "mobileTitle": "Viso, corpo, unghie, ciglia e sopracciglia. Bella Beauty è in Via Giuseppe Mazzini 38, a Busto Arsizio."
+  },
+  "treatments": {
+    "eyebrow": "BELLA BEAUTY",
+    "title": "Da dove vuoi iniziare?",
+    "text": "Laser, viso e corpo. Nails, lash e brow. Le aree di trattamento presentate dal centro, con disponibilità da concordare direttamente.",
+    "action": "CHIEDI INFORMAZIONI"
+  },
+  "services": [
+    {
+      "title": "Mani e piedi",
+      "text": "Manicure, semipermanente, gel e pedicure: consulta i servizi sul profilo di prenotazione.",
+      "photo": "34930141"
+    },
+    {
+      "title": "Viso",
+      "text": "Il centro presenta trattamenti viso e servizi dedicati alla cura estetica della pelle.",
+      "photo": "7446693"
+    },
+    {
+      "title": "Lash & brow",
+      "text": "Laminazione ciglia e sopracciglia, extension e definizione: guarda i video originali pubblicati dal centro.",
+      "photo": "6476077"
+    },
+    {
+      "title": "Corpo ed epilazione",
+      "text": "Epilazione a cera e laser, trattamenti corpo e massaggi: chiedi quale appuntamento prenotare.",
+      "photo": "5240834"
+    }
+  ],
+  "why": "SCOPRI I TRATTAMENTI",
+  "philosophy": {
+    "eyebrow": "LO STUDIO",
+    "title": "Bella Beauty, in Via Mazzini 38.",
+    "text": "Il centro estetico presenta un’offerta che comprende estetica di base e avanzata. Per orari, disponibilità e informazioni aggiornate puoi usare il contatto WhatsApp pubblicato o consultare il profilo Treatwell."
+  },
+  "feature": {
+    "title": "Prima del laser, una domanda.",
+    "text": "Nel post del 26 agosto 2026, Bella Beauty ha presentato una prova gratuita del Laser Trilogy, su prenotazione. Chiedi al centro se l’iniziativa è ancora disponibile e quali condizioni si applicano.",
+    "source": "https://www.instagram.com/p/Dcg5QDfMDrX/",
+    "sourceLabel": "Post ufficiale · 26 agosto 2026",
+    "caption": "La prova pubblicata non è una garanzia di disponibilità attuale o di risultato.",
+    "action": "CHIEDI DELLA PROVA"
+  },
+  "work": {
+    "title": "I lavori, dal profilo ufficiale.",
+    "text": "Video originali pubblicati da Bella Beauty. Le fotografie di anteprima sono illustrative; il player apre i contenuti del centro. Gli ultimi tre video sono dall’archivio del 2023.",
+    "videos": [
+      {
+        "code": "DgK_JO7oNVo",
+        "title": "Epilazione a cera · novembre 2026",
+        "photo": "5240834"
+      },
+      {
+        "code": "DdJKu5oMxJd",
+        "title": "Laminazione · settembre 2026",
+        "photo": "6476077"
+      },
+      {
+        "code": "Cz57dJoIuRs",
+        "title": "Filo arabo e tinta sopracciglia · archivio 2023",
+        "photo": "9774678"
+      },
+      {
+        "code": "C0RoAuioh1y",
+        "title": "Laminazione ciglia · archivio 2023",
+        "photo": "6706866"
+      },
+      {
+        "code": "C0RnwTQI2-c",
+        "title": "Extension ciglia · archivio 2023",
+        "photo": "15327097"
+      }
+    ]
+  },
+  "fullmedia": {
+    "title": "Il tuo prossimo appuntamento.",
+    "action": "SCRIVI A BELLA BEAUTY"
+  },
+  "catalog": {
+    "title": "Servizi e prezzi pubblicati",
+    "text": "Una selezione dei servizi più richiesti sul profilo Treatwell, consultato il 14 dicembre 2026. Prezzi, durata e disponibilità si confermano prima della prenotazione. Il listino completo è sul profilo ufficiale di prenotazione.",
+    "groups": [
+      {
+        "title": "Mani",
+        "photo": "34930141",
+        "items": [
+          {
+            "name": "Applicazione semipermanente Mani",
+            "duration": "30 min",
+            "price": "20 €"
+          },
+          {
+            "name": "Applicazione smalto",
+            "duration": "1 ora",
+            "price": "25 €"
+          }
+        ]
+      },
+      {
+        "title": "Ciglia",
+        "photo": "6476077",
+        "items": [
+          {
+            "name": "Laminazione Ciglia",
+            "duration": "1 ora",
+            "price": "60 €"
+          },
+          {
+            "name": "Rimozione Extension Ciglia",
+            "duration": "1 ora 15 min",
+            "price": "15 €"
+          }
+        ]
+      },
+      {
+        "title": "Piedi",
+        "photo": "7446693",
+        "items": [
+          {
+            "name": "Rimozione Semipermanente Piedi",
+            "duration": "15 min",
+            "price": "10 €"
+          }
+        ]
+      }
+    ],
+    "sourceLabel": "LISTINO COMPLETO E PRENOTAZIONI"
+  },
+  "contact": {
+    "title": "Busto Arsizio. Bella Beauty.",
+    "addressLabel": "VIENI A TROVARCI",
+    "contactLabel": "INFORMAZIONI",
+    "socialLabel": "SEGUI IL CENTRO",
+    "directions": "INDICAZIONI",
+    "emailLabel": "SCRIVICI VIA EMAIL",
+    "text": "Disponibilità e condizioni dei trattamenti si concordano con il centro. Le prenotazioni online restano sul profilo Treatwell."
+  },
+  "ui": {
+    "menu": "Menu",
+    "close": "Chiudi",
+    "previous": "Precedente",
+    "next": "Successivo",
+    "play": "Apri video",
+    "pause": "Pausa animazioni",
+    "resume": "Riprendi animazioni",
+    "illustration": "Immagine illustrativa",
+    "native": "VIDEO UFFICIALE",
+    "visit": "Apri su Instagram",
+    "preview": "Anteprima indipendente realizzata per Bella Beauty. Materiale illustrativa da Pexels: non ritrae necessariamente centro, personale o clienti. I video dei lavori aprono il player ufficiale Instagram.",
+    "booking": "Prenota",
+    "whatsapp": "WhatsApp",
+    "source": "Fonte ufficiale"
+  }
+}

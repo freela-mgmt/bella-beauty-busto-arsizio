@@ -1,0 +1,11 @@
+{
+  "id": "odyssee",
+  "referenceCatalogId": "ref-ab1c54705ecf",
+  "source_url": "https://www.odyssee.com.au/",
+  "blueprint": "research/reference-engineering/odyssee-20261214/blueprint.json",
+  "layout_owner": "reference",
+  "motion_owner": "reference",
+  "palette_owner": "UI/UX Pro Max",
+  "typography_owner": "UI/UX Pro Max",
+  "fit": "adjacent medical aesthetics; nonmedical facts only"
+}
